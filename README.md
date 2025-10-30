@@ -68,3 +68,7 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+## Project architecture
+
+For a route-by-route breakdown of how streaming, persistence, and AI tooling fit together, see the [architecture overview](docs/ARCHITECTURE.md).
